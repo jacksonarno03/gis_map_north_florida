@@ -34,9 +34,7 @@ def main():
 
     print("Starting environmental monitor...")
 
-    # ----------------------------------------
-    # 1. Vector data processing
-    # ----------------------------------------
+    # Vector data processing
 
     file_path = download_forest_data()
 
@@ -51,9 +49,7 @@ def main():
 
     summary = summarize_data(forest_data)
 
-    # ----------------------------------------
-    # 2. Raster data processing
-    # ----------------------------------------
+    # Raster data processing
 
     raster_data = load_loss_data()
 
@@ -66,9 +62,7 @@ def main():
         forest_data
     )
 
-    # ----------------------------------------
-    # 3. Data validation
-    # ----------------------------------------
+    # Data validation
 
     validate_results(
         regional_loss,
@@ -76,9 +70,7 @@ def main():
         summary
     )
 
-    # ----------------------------------------
-    # 4. Export analytical results
-    # ----------------------------------------
+    # Export analytical results
 
     export_annual_statistics(
         regional_loss,
